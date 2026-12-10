@@ -1,5 +1,5 @@
 # Rules
-- One sheet per feature: products/<product>/<ID>.xlsx (e.g. FLT-001.xlsx)
+- One sheet per feature: products/<product>/Athena_Feature_Validation-<CODE>.xlsx (e.g. Athena_Feature_Validation-FLT.xlsx)
 - Test case IDs: <ID>-TC-01, -TC-02 …
 - Test cases start at row 18. Column E = Athena demo; F, H, I, J = tester only.
 - Status: PASS, FAIL, NOT TESTED, BLOCKED, N/A. New cases start as NOT TESTED.
