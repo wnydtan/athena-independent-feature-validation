@@ -1,0 +1,6 @@
+*.mp4
+*.mov
+*.MOV
+*.MP4
+.DS_Store
+~$*.xlsx
